@@ -1,0 +1,4 @@
+-Computer Science is the study and use of computers, also may including coding and programming computers.
+-The advantages of being able to write programs includes, knowing another language, and being able to do stuff that others will think is "magic".
+-I'm learning Computer Science to better myself in a field I want to be in, like game or software developement.
+-Computer Science relates to my future career because it creates a much bigger path I can take.                  
