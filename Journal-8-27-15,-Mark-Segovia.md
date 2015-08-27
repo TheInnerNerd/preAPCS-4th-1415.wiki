@@ -1,0 +1,3 @@
+-A commandline is command typed into the Command Prompt
+-Command Prompt is good for telling a computer what to do.
+-I think you can use the Konsole
