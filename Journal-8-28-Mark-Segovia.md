@@ -1,0 +1,3 @@
+-You need to Linux commands for this class to able to know how to tell a computer what to do using Konsole, and practice coding. 
+-To practice new commands, and use these combined commands to do new things.
+-I think Linux has a big impact in dealing wiith programming.
