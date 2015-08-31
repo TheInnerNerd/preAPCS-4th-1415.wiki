@@ -1,0 +1,3 @@
+-Hazing is when you force someone todo that puts their mental and physical health at risk, usually for initiations.
+-Hazing does not really happen in CS.
+-The in Dunning-Kruger effect is when someone of lesser knownledge thinks they have knowledge but in reality they fail to recognize their own lack of knowledge. and genunine skill in others. It can negatively impact CSin a way that someone might put someelse down, or put them down because they dont know any better.
