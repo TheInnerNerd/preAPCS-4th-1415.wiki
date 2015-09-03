@@ -1,1 +1,1 @@
--I believe that the expectations for problem sovling will be high, because we were given a 5 step guide to problem solve.
+-I believe that the expectations for problem solving will be high.Like high quality no half done problem solving, because is it were half done the problem wouldn't be completely solved. because we were given a 5 step guide to problem solve.
