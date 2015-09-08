@@ -1,0 +1,2 @@
+-Version Control is a software that records and keeps tracks of file.
+-Version Control is good for file control and keeping track of them.
